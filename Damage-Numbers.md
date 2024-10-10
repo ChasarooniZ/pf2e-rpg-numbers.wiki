@@ -2,4 +2,4 @@
 
 Adds numbers that pop up based on damage token has rolled on it, or that it takes.
 
-Settings are as follows:
+### Settings
